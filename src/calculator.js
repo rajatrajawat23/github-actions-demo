@@ -18,6 +18,17 @@ class Calculator {
     }
     return a / b;
   }
+
+  power(base, exponent) {
+    return Math.pow(base, exponent);
+  }
+
+  sqrt(n) {
+    if (n < 0) {
+      throw new Error('Cannot calculate square root of negative number');
+    }
+    return Math.sqrt(n);
+  }
 }
 
 module.exports = Calculator;
