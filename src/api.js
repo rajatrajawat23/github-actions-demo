@@ -17,20 +17,20 @@ app.post('/calculate', (req, res) => {
   try {
     let result;
     switch(operation) {
-      case 'add':
-        result = calc.add(a, b);
-        break;
-      case 'subtract':
-        result = calc.subtract(a, b);
-        break;
-      case 'multiply':
-        result = calc.multiply(a, b);
-        break;
-      case 'divide':
-        result = calc.divide(a, b);
-        break;
-      default:
-        return res.status(400).json({ error: 'Invalid operation' });
+    case 'add':
+      result = calc.add(a, b);
+      break;
+    case 'subtract':
+      result = calc.subtract(a, b);
+      break;
+    case 'multiply':
+      result = calc.multiply(a, b);
+      break;
+    case 'divide':
+      result = calc.divide(a, b);
+      break;
+    default:
+      return res.status(400).json({ error: 'Invalid operation' });
     }
     res.json({ result });
   } catch (error) {
