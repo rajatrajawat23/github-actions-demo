@@ -54,4 +54,32 @@ describe('Calculator', () => {
       expect(calc.divide(5, 2)).toBe(2.5);
     });
   });
+
+  describe('power', () => {
+    test('should calculate power of two numbers', () => {
+      expect(calc.power(2, 3)).toBe(8);
+    });
+
+    test('should handle power of zero', () => {
+      expect(calc.power(5, 0)).toBe(1);
+    });
+
+    test('should handle negative exponents', () => {
+      expect(calc.power(2, -2)).toBe(0.25);
+    });
+  });
+
+  describe('sqrt', () => {
+    test('should calculate square root', () => {
+      expect(calc.sqrt(9)).toBe(3);
+    });
+
+    test('should handle perfect squares', () => {
+      expect(calc.sqrt(16)).toBe(4);
+    });
+
+    test('should throw error for negative numbers', () => {
+      expect(() => calc.sqrt(-4)).toThrow('Cannot calculate square root of negative number');
+    });
+  });
 });
